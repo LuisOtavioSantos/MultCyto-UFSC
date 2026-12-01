@@ -1,0 +1,27 @@
+path: L:\DOCUMENTOS\DATASETS\UNIFIED\FINAL\UFSC_Multi-Cyto_Dataset
+train: train/images
+val: val/images
+test: test_remapped/images
+nc: 21
+names:
+- pap_anormal
+- pap_saudavel
+- pap_fora_de_foco
+- pap_sanguinea
+- pap_em_divisao
+- pap_nao_definida
+- pap_reacional
+- agnor_Nucleus
+- agnor_Cluster
+- agnor_Satellite
+- agnor_Nucleus_out_of_focus
+- agnor_non_viable_nucleus
+- agnor_Leukocyte_Nucleus
+- feulgen_alterada
+- feulgen_intermediaria
+- feulgen_velhas
+- feulgen_sujeira
+- feulgen_sobreposicao
+- feulgen_nao_identificado
+- feulgen_neutrofilo
+- feulgen_mancha
